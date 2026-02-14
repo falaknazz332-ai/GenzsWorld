@@ -62,7 +62,7 @@ nav ul{
     justify-content: center;
 }
   .hero-section {
-  background-image:url(../images/genz2.jpg);
+  background-image:url(./images/genz2.png);
   height: 100vh; /*height ko control krny k liye */
 display: flex;
 width: 100vw;
